@@ -27,7 +27,7 @@ It does **not** rely on heavy pre-trained models or external APIs. It implements
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/ENC3LL/SimpleNeuralChatbot.git](https://github.com/ENC3LL/SimpleNeuralChatbot.git)
+    git clone [https://github.com/VYAREY/Basic-AI.git](https://github.com/VYAREY/Basic-AI.git)
     cd SimpleNeuralChatbot
     ```
 
@@ -101,7 +101,7 @@ After editing the JSON, **run `train.py` again** to update the model.
 
 1. **Клонируйте репозиторий:**
 ```bash
-git clone [https://github.com/ENC3LL/SimpleNeuralChatbot.git](https://github.com/ENC3LL/SimpleNeuralChatbot.git)
+git clone [https://github.com/VYAREY/Basic-AI.git](https://github.com/VYAREY/Basic-AI.git)
 cd SimpleNeuralChatbot
 
 ```
